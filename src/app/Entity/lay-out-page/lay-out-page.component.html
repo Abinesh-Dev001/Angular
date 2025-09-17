@@ -1,0 +1,26 @@
+<mat-sidenav-container class="matcontainer">
+    <mat-sidenav class="slideBar" mode="side" [(opened)]="slideBarOpenner">
+        <mat-toolbar class="miniToolBar">
+            {{translationService.getText('General','Menu')}}
+        </mat-toolbar>
+        <mat-nav-list>
+            <div class="slideBarList">
+                <a href="#">{{translationService.getText('LayOut','MovieTicket')}}</a>
+            </div>
+        </mat-nav-list>
+    </mat-sidenav>
+    <mat-sidenav-content class="border border-secondary rounded">
+        <mat-toolbar class="main-toolbar">
+            <button [ngStyle]="{'color':'white'}" mat-icon-button (click)="slideBarOpenner = !slideBarOpenner">
+                <mat-icon>menu</mat-icon>
+            </button>
+            <span>Ticket Booking</span>
+            <div class="navAlign">
+                <button class="btn btn-primary" routerLink="login">{{translationService.getText('General','LogOut')}}</button>
+            </div>
+        </mat-toolbar>
+        <div class="render-content border border-secoondary rounded">
+            <router-outlet></router-outlet>
+        </div>
+    </mat-sidenav-content>
+</mat-sidenav-container>

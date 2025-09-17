@@ -1,0 +1,76 @@
+{
+    "root":{
+        "Register":{
+            "Name":{
+                "ta":"பெயர்",
+                "en":"Name"
+            },
+            "Age":{
+                "ta":"வயது",
+                "en":"Age"
+            },
+            "Gender":{
+                "ta":"பாலினம்",
+                "en":"Gender"
+            },
+            "Distic":{
+                "ta":"மாவட்டம்",
+                "en":"Distic"
+            },
+            "State":{
+                "ta":"மாநிலம்",
+                "en":"State"
+            },
+            "Email":{
+                "ta":"மின்னஞ்சல்",
+                "en":"Email"
+            },
+            "Password":{
+                "ta":"கடவுச்சொல்",
+                "en":"Password"
+            },
+            "Role":{
+                "ta":"Role",
+                "en":"Role"
+            },
+            "Submit":{
+                "ta":"சமர்ப்பிக்கவும்",
+                "en":"Submit"
+            },
+            "Cancel":{
+                "ta":"ரத்து செய்",
+                "en":"Cancel"
+            },
+            "Header1":{
+                "ta":"பயனர் பதிவு",
+                "en":"User Register"
+            }
+        },
+        "General":{
+            "Loading":{
+                "en":"Loading"
+            },
+            "Login":{
+                "en":"Login"
+            },
+            "LogOut":{
+                "en":"Logout"
+            },
+            "Register":{
+                "en":"Register"
+            },
+            "Menu":{
+                "en":"Menu"
+            },
+            "CinemaParadise":{
+                "en":"Cinema Paradise"
+            }
+        },
+        "LayOut":{
+            "MovieTicket":{
+                "en":"Movie Ticket Booking",
+                "ta":"திரைப்பட டிக்கெட் முன்பதிவு"
+            }
+        }
+    }
+}

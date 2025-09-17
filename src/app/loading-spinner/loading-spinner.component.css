@@ -1,0 +1,19 @@
+.loading-background {
+	position: fixed;
+	left: 0;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(20, 16, 16, 0.6);
+	transition: 0.4s;
+	z-index: 99999;
+}
+
+.loading-background .spinner-grow {
+	position: absolute;
+	left: calc(50% - 25px);
+	top: calc(50% - 25px);
+	width: 50px;
+}

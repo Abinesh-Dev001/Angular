@@ -1,0 +1,129 @@
+<div style="width: 100%; background-image: url('images/Register3.jpeg'); background-size: cover; height: 100%;">
+  <div class="d-flex justify-content-center align-items-center" style="min-height: 100vh;">
+    <form [formGroup]="form" class="form-container  border  rounded p-1" style="width: 800px;">
+      <div class="form-background">
+      </div>
+      <div class="form-content">
+                <h4 class="text-center mb-4" style="text-decoration: underline;">
+                  {{translationServiceService.getText('Register','Header1')}}
+                </h4>
+
+                <div class="row">
+                   <!-- Column 1 -->
+                  <div class="col-4">
+                    <div class="mb-3">
+                      <label class="form-label">{{translationServiceService.getText('Register','Name')}}</label>
+                      <input class="form-control" type="text" formControlName="userName"/>
+                      <span class="text-danger" *ngIf="!form.get('userName')?.valid&&form.get('userName')?.touched">
+                        user name need*
+                      </span>
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label">{{translationServiceService.getText('Register','Password')}}</label>
+                      <input class="form-control" type="email" formControlName="userPassword"/>
+                      <span class="text-danger" *ngIf="!form.get('userPassword')?.valid && form.get('userPassword')?.touched">
+                        password need*
+                      </span>
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label">{{translationServiceService.getText('Register','State')}}</label>
+                      <kendo-dropdownlist
+                      formControlName="userState"
+                      [data]="StateList"
+                      [textField]="'stateName'"
+                      [valueField]="'stateID'"
+                      [defaultItem]="defaultState"
+                      [kendoDropDownFilter]="filterWork"
+                      [valuePrimitive]="true"
+                      (filterChange)="stateFilterChange($event)"
+                      (valueChange)="getStateValueFunction($event)"
+                      (selectionChange)="StateSelectionChange($event)"
+                      [popupSettings]="{popupClass:'selectedItem'}"
+                      >
+                      </kendo-dropdownlist>
+                    </div>
+                  </div>
+
+                   <!-- Column 2 -->
+                  <div class="col-4">
+                    <div class="mb-3">
+                      <label class="form-label">{{translationServiceService.getText('Register','Age')}}</label>
+                      <input class="form-control" type="number" formControlName="userAge"/>
+                      <span class="text-danger" *ngIf="!form.get('userAge')?.valid && form.get('userAge')?.touched">
+                        age need*
+                      </span>
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label">{{translationServiceService.getText('Register','Gender')}}</label>
+                      <kendo-dropdownlist
+                      formControlName="userGender"
+                      [data]="GenderList"
+                      [textField]="'genderName'"
+                      [valueField]="'genderID'"
+                      [kendoDropDownFilter]="filterWork"
+                      [defaultItem]="defaultGender"
+                      [valuePrimitive]="true"
+                      (filterChange)="genderFilterChange($event)"
+                      (valueChange)="getGenderValueFunction($event)"
+                      [popupSettings]="{popupClass:'selectedItem'}">
+                      </kendo-dropdownlist>
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label">{{translationServiceService.getText('Register','Distic')}}</label>
+                      <kendo-dropdownlist
+                      formControlName="userDistic"
+                      [data]="DisticList"
+                      [textField]="'cityName'"
+                      [valueField]="'cityID'"
+                      [defaultItem]="defaultDistic"
+                      [kendoDropDownFilter]="filterWork"
+                      [valuePrimitive]="true"
+                      (filterChange)="disticFilterChange($event)"
+                      (valueChange)="getDisticValueFunction($event)"
+                      (selectionChange)="StateSelectionChange($event)"
+                      [popupSettings]="{popupClass:'selectedItem'}"
+                      >
+                      </kendo-dropdownlist>
+                    </div>        
+                  </div>
+                  <!-- Column 3 -->           
+                    <div class="col-4">
+                      <div class="mb-3">
+                        <label class="form-label">{{translationServiceService.getText('Register','Email')}}</label>
+                        <input class="form-control" type="text" formControlName="userEmail" formControlName="userEmail"/>
+                        <span class="text-danger" *ngIf="!form.get('userEmail')?.valid && form.get('userEmail')?.touched">
+                          email need*
+                        </span>
+                      </div>
+                      <div class="mb-3">
+                        <label class="form-label">{{translationServiceService.getText('Register','Role')}}</label>
+                        <kendo-dropdownlist
+                        formControlName="userRole"
+                        [data]="RoleList"
+                        [textField]="'roleName'"
+                        [valueField]="'roleID'"
+                        [kendoDropDownFilter]="filterWork"
+                        [defaultItem]="defaultRole"
+                        [valuePrimitive]="true"
+                        (filterChange)="roleFilterChange($event)"
+                        (valueChange)="getRoleValueFunction($event)"
+                        (selectionChange)="RoleSelectionChage($event)"
+                        [popupSettings]="{popupClass:'selectedItem'}"
+                        >
+                        </kendo-dropdownlist>
+                      </div>
+                    </div>
+                </div>
+
+              <div class="text-center">
+                <button type="button" class="btn btn-danger me-2" (click)="onCancel()">
+                  {{translationServiceService.getText('Register','Cancel')}}
+                </button>
+                <button type="submit" class="btn btn-primary" (click)="onsubmit()" [disabled]="!form.valid">
+                  {{translationServiceService.getText('Register','Submit')}}
+                </button>
+              </div>
+      </div> 
+    </form>
+  </div>
+</div>

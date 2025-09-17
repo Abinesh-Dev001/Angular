@@ -1,1 +1,16 @@
 /* You can add global styles to this file, and also import other style files */
+.selectedItem .k-list-content .k-list-item.k-selected{
+    background-color: #87CEEB;
+    color: white;
+}
+
+.k-selected.k-list-optionlabel,
+.k-selected.k-list-optionlable:hover
+{
+    color: white;
+    background-color: #87CEEB !important;
+}
+
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
